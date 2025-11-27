@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+*.suo
+*.vscode/
+*.vs/
+*.nupkg
+*.exe
+*.dll
+*.pdb
